@@ -1,0 +1,7 @@
+{
+  "code": 16,
+  "name": "OpenHZ 2.2.1",
+  "notes": "Actualización con acceso por Key/HWID y tema midnight/sunset. Key siempre visible en pantalla principal. Limitador interno de cambios invisible.",
+  "file": "OpenHz-2.2.1.apk",
+  "sha256": "pending"
+}
