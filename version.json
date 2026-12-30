@@ -1,1 +1,7 @@
-{"code":16,"name":"OpenHZ 2.2.1","file":"OpenHz-2.2.1.apk","sha256":"72525215aa7c849cb88608295b3f7b6aec32181bb079f596a6b0e91282aa185f","notes":"Actualización con acceso por Key/HWID y tema midnight/sunset. Key siempre visible en pantalla principal. Limitador interno de cambios invisible."}
+{
+ "code": 15,
+ "name": "2.2.0",
+ "file": "OpenHz-2.2.0.apk",
+ "sha256": "31fb0908d6b06e0e357dc8409141f50e9f2b0d7bc44d1fd21a91288dfb0862db",
+ "notes": "Si tenés la 2.1.0: desinstalala y bajá esta desde el link (cambió la firma)."
+}
